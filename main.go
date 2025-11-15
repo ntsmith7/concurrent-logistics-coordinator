@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	css "challenge/client"
+	//css "challenge/client"
 	"challenge/internal/coordinator"
 	"challenge/internal/domain"
 	"challenge/internal/ledger"
@@ -17,10 +17,9 @@ import (
 )
 
 var (
-	endpoint = flag.String("endpoint", "https://api.cloudkitchens.com", "Problem server endpoint")
-	auth     = flag.String("auth", "", "Authentication token (required)")
-	name     = flag.String("name", "", "Problem name. Leave blank (optional)")
-	seed     = flag.Int64("seed", 0, "Problem seed (random if zero)")
+	auth = flag.String("auth", "", "Authentication token (required)")
+	name = flag.String("name", "", "Problem name. Leave blank (optional)")
+	seed = flag.Int64("seed", 0, "Problem seed (random if zero)")
 
 	rate = flag.Duration("rate", 500*time.Millisecond, "Inverse order rate")
 	min  = flag.Duration("min", 4*time.Second, "Minimum pickup time")
